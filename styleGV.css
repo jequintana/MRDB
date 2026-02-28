@@ -1,0 +1,98 @@
+/* Reset default margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base styles for the body */
+body {
+    font-family: 'Roboto', sans-serif; /* Use Google Fonts Roboto */
+    background-color: #fff7f9; /* Background color for the body */
+    color: var(--text-color); /* Text color using custom property */
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+}
+
+/* Header styles */
+h1 {
+    background: #ffb4c6; /* Primary color using custom property */
+    font-size: 400%;
+    color: white; 
+    margin: 0px;
+    font-family: 'Montserrat', sans-serif; /* Use Google Fonts Montserrat */
+    font-weight: 600;
+    text-shadow: 5px 5px 1px #fc7a98;
+    text-align: center;
+}
+h2{
+    color: #fc7a98;
+    text-align:center;
+}
+/* Paragraph (text) styles */
+p {
+    color: #ff7d9b; /* Text color */
+    text-align: center;
+}
+
+/* Button styles */
+button {
+    background-color: var(--primary-color); /* Primary color using custom property */
+    color: #fff; /* Button text color */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Define button styles on hover */
+button:hover {
+    background-color: var(--link-color); /* Link color using custom property */
+    color: #fff;
+}
+
+/* Chart container styles */
+
+.chart-container {
+    width: 100; /* Adjust the width as needed */
+    max-width: 400px; /* Set a maximum width if necessary */
+    margin: 0 auto; /* Center the chart horizontally */
+    border: 1px solid #ccc; /* Add a border if desired */
+    
+    background-color: #fff; /* Set background color */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2); /* Add a shadow for a container effect */
+}
+
+/* Canvas styles (for the chart) */
+canvas {
+    width: 90%;
+    height: auto;
+}
+
+/* Back button styles */
+.back-button {
+    background-color: #ffb4c6; /* Button background color */
+    color: #fff; /* Button text color */
+    border: none;
+    
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 16px; /* Button font size */
+    text-decoration: none; /* Remove underline from the link */
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    width:250px;
+    height: 10 px;
+
+}
+
+/* Define back button styles on hover */
+.back-button:hover {
+    background-color: #fc7a98; /* Button background color on hover */
+}

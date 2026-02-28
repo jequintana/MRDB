@@ -1,0 +1,78 @@
+/* Reset default margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Define custom CSS variables */
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --transition-speed: 0.3s;
+}
+
+/* Base styles for the body */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+}
+
+/* Header styles */
+h1 {
+    background: var(--primary-color);
+    font-size: 300%;
+    color: white; 
+    margin: 0px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-shadow: 5px 5px 1px #fc7a98;
+    text-align: center;
+}
+p{
+    color:  #ff7d9b;
+    text-align:center;
+
+}
+/* Button styles */
+button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    margin-left: 10px;
+    margin-bottom:20px;
+}
+
+/* Define button styles on hover */
+button:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+/* Chart container styles */
+.chartContainer {
+    width: 300px; /* Adjust the width as needed */
+    height: 300px; /* Adjust the height as needed */
+    margin: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

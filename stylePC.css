@@ -1,0 +1,116 @@
+
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #fc7a98;
+    --box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    --transition-speed: 0.3s;
+}
+
+
+/* Reset and basic styles */
+body, h1, h2, form {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff7f9;
+    font-family: Arial, sans-serif;
+    
+}
+
+
+h1{
+    font-size: 200%;
+    text-shadow: 5px 5px 1px #fc7a98;
+    text-align:center;
+    background:#ffb4c6;
+    color: white;
+}
+h2 {
+    color: var(--link-color);
+    text-align: center; /* Center align H2 elements */
+    margin: 20px 0; /* Add top and bottom margins */
+    text-shadow: 1px 1px 1px #d9d9d9;
+}
+
+/* Form container styling */
+.patient-form {
+    max-width: 400px;
+    margin: 20px auto; /* Add top and bottom margin */
+    padding: 20px;
+    border-radius: 5px;
+    background-color: white; /* Set a background color */
+    box-shadow: var(--box-shadow); /* Add shadow for depth */
+    color: var(--text-color);
+}
+
+/* Input field styling */
+.patient-form input[type="text"],
+.patient-form input[type="date"],
+.patient-form select,
+.patient-form textarea {
+    width: 90%; /* Full width */
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); /* Inner shadow for depth */
+}
+
+.patient-form input[type="submit"] {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block; /* Make the button block level */
+    width: 50%; /* Full width */
+    margin: 10px auto; /* Center the button horizontally */
+    
+}
+
+.patient-form input[type="submit"]:hover {
+    background-color: var(--link-color);
+}
+
+.action-button, .back-button {
+    background-color: var(--primary-color); /* Pink background */
+    color: #fff; /* White text */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    display: block; /* Block level for full width */
+    width: fit-content; /* Adjust width to fit the content */
+    margin: 10px auto; /* Center the button horizontally */
+    text-decoration: none; /* Remove underline from text */
+}
+
+.action-button:hover, .back-button:hover {
+    background-color: var(--link-color); /* Change color on hover */
+}
+
+.button-container {
+    text-align: center; /* Center-align buttons within the container */
+}
+.button-link {
+    text-decoration: none; /* Removes underline */
+    color: inherit; /* Inherits the text color */
+    display: inline-block; /* Aligns properly with the button */
+}
+
+
+.success-message {
+    color: #fc7a98; /* or any other color you prefer */
+    text-align: center; /* Center-align the text */
+    margin-top: 20px; /* Add some space above the message */
+}

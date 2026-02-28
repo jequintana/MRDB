@@ -1,0 +1,146 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+}
+
+header {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 1rem 0;
+    padding-left: 10px;
+    text-align: center;
+}
+
+i {
+    font-size: 24px; /* Adjust the icon size */
+    margin-left: 10px; /* Add some spacing between the icon and text */
+}
+
+h1 {
+    margin: 1px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-shadow: 5px 5px 1px #fc7a98;
+    font-size: 200%;
+}
+
+
+
+
+ul li a:hover {
+    background: #fc7a98;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 100px) {
+    h1,
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    header {
+        padding: 0.5rem 0;
+    }
+}
+
+/* Animation for Links */
+@keyframes linkFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+ul li a {
+    animation: linkFadeIn 0.5s ease-in-out;
+}
+
+/* Style for form container */
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: var(--box-shadow);
+}
+
+/* Style for input containers */
+.input-container {
+    margin-bottom: 10px
+}
+
+/* Style for labels */
+.input-container label {
+    font-weight: bold;
+    color: #fc7a98;
+}
+
+/* Style for submit button */
+input[name="submit"] {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Define button styles on hover */
+input[name="submit"]:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+/* Center-align the back button */
+.back-button-container {
+    text-align: center;
+}
+
+.back-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Define button styles on hover */
+.back-button:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+.center-message {
+    text-align: center;
+    color: #fc7a98
+}

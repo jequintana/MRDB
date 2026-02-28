@@ -1,0 +1,120 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+}
+
+header {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 1rem 0;
+    padding-left: 10px;
+    text-align: left;
+  
+    
+}
+i {
+    font-size: 24px; /* Adjust the icon size */
+    margin-left: 10px; /* Add some spacing between the icon and text */
+}
+
+h1 {
+    margin: 1px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-shadow: 5px 5px 1px #fc7a98;
+}
+
+h2 {
+    background: var(--secondary-color);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    box-shadow: var(--box-shadow);
+    text-shadow: 2px 2px 3px #fc7a98;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+    
+}
+
+
+
+.link-section { /* links*/
+
+    background: #ffb4c633;
+    padding: 1rem;
+    margin: 1rem auto;
+    border-radius: 5px;
+    max-width: 200px;
+    transition: background-color var(--transition-speed);
+    text-align: center;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li a {
+    display: block;
+    padding: 0.5rem;
+  
+    color: var(--link-color);
+    text-decoration: none;
+    
+    margin-bottom: 5px;
+    border-radius: 3px;
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed), color var(--transition-speed);
+}
+
+ul li a:hover {
+    background:  #fc7a98;
+    color:  #ffffff;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 100px) {
+    h1, h2 {
+        font-size: 1.2rem;
+    }
+
+    header {
+        padding: 0.5rem 0;
+    }
+}
+
+/* Animation for Links */
+@keyframes linkFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+ul li a {
+    animation: linkFadeIn 0.5s ease-in-out;
+}

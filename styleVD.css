@@ -1,0 +1,131 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #ff7d9b;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+    text-align: center; /* Center-align the text in the body */
+}
+
+
+h1 {
+    font-size: 120%; /* Adjust the font size for subheadings */
+    background: var(--secondary-color);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    box-shadow: var(--box-shadow);
+    text-shadow: 2px 2px 3px #fc7a98;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+p {
+    font-size: 120%; /* Adjust the font size for paragraphs */
+}
+
+/* Style for form container */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: var(--box-shadow);
+    text-align: left;
+    transform: scale(0.95); /* Adjust the scale value to scale down the form content */
+     /* Center the scaling origin */
+}
+
+/* Style for input containers */
+p {
+    margin-bottom: 10px;
+}
+
+/* Style for labels */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 95%;
+}
+
+input[type="submit"] {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 120%; /* Increase the font size for the submit button */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Define button styles on hover */
+input[type="submit"]:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+.exit-button {
+    background-color: var(--primary-color); /* Example primary color */
+    color: #fff; /* White text */
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 110%; /* Adjust the font size as needed */
+    transition: background-color 0.3s, color 0.3s;
+    display: inline-block; /* For inline display with center alignment */
+    text-decoration: none; /* Remove underline */
+    margin: 20px auto; /* Center the button horizontally */
+    text-align: center; /* Center the text inside the button */
+}
+
+.exit-button:hover {
+    background-color: var(--link-color); /* Change color on hover */
+}
+.success-message{
+    color:#fc7a98;
+}
+
+.response-button {
+    background-color: var(--primary-color); /* Use the primary color */
+    color: #fff; /* White text */
+    border: none; /* Remove any border */
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 110%; /* Adjust the font size as needed */
+    transition: background-color 0.3s, color 0.3s;
+    display: inline-block; /* Inline display for alignment */
+    margin: 5px; /* Margin for spacing */
+    text-decoration: none; /* Remove underline from text */
+}
+
+.response-button:hover {
+    background-color: var(--link-color); /* Change color on hover */
+}

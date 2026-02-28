@@ -1,0 +1,186 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --hover-background: #ffd7e1;
+    --button-color: #ff7d9b;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+    text-shadow: 2px 2px 1px #fc7a98;
+}
+
+/* Button styling */
+button, input[type="submit"] {
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: var(--hover-background);
+    box-shadow: var(--box-shadow);
+}
+
+/* Styling for link that looks like a button */
+a.button-link {
+    text-decoration: none;
+}
+
+a.button-link button {
+    all: unset;
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+a.button-link button:hover {
+    background-color: var(--hover-background);
+    box-shadow: var(--box-shadow);
+}
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --hover-background: #ff7d9b;
+    --button-color: #ffb4c6;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+}
+h1 {
+    margin: 1px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size:350%;
+    text-shadow: 5px 5px 1px #fc7a98;
+    background:#ffb4c6;
+    color:white;
+}
+h2{
+    color:#fc7a98;
+    text-shadow: none
+}
+
+/* Button styling */
+button, input[type="submit"] {
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: var(--hover-background);
+    box-shadow: var(--box-shadow);
+}
+
+/* Styling for link that looks like a button */
+a.button-link {
+    text-decoration: none;
+}
+
+a.button-link button {
+    all: unset;
+    background-color: var(--button-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+a.button-link button:hover {
+    background-color: var(--hover-background);
+    box-shadow: var(--box-shadow);
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+
+/* Center align the results table */
+table {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    width: 80%; /* Adjust as needed */
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--secondary-color);
+    color: #ff7d9b;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+.no-results {
+    color: #7d7fff; /* Example: pink color */
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}

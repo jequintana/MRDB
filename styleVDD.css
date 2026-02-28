@@ -1,0 +1,104 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --secondary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --hover-background: #ffd7e1;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --transition-speed: 0.3s;
+}
+
+/* Center everything */
+
+/* Apply global styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    line-height: 1.0;
+}
+
+
+
+i {
+    font-size: 24px;
+    margin-left: 10px;
+}
+
+h1 {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-shadow: 2px 2px 1px #fc7a98;
+}
+
+h2 {
+    text-align: center;
+    color: #ff7d9b;
+}
+
+
+/* Style for form container */
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: var(--box-shadow);
+}
+.container:hover{
+    background:  #ff7d9b;
+    color: white;
+    
+}
+
+/* Style for submit buttons */
+.button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 10px 0;
+}
+
+/* Define button styles on hover */
+.button:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+
+
+/* Center the button */
+form {
+    text-align: center;
+}
+
+.custom-button {
+    background-color: #ffb4c6; /* Set your desired background color */
+    color: #fff; /* Set your desired text color */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 10px 0; /* Add margin to control vertical spacing between buttons */
+}
+
+.custom-button:hover {
+    background-color: #fc7a98; /* Change the background color on hover */
+}

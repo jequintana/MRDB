@@ -1,0 +1,93 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+
+/* Custom Properties */
+:root {
+    --primary-color: #ffb4c6;
+    --link-color: #ff7d9b;
+    --text-color: #333;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f9;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.0;
+}
+
+h1 {
+    background: var(--primary-color);
+    font-size: 40px;
+    color: white;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-shadow: 5px 5px 1px #fc7a98;
+}
+
+/* Style for form container */
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+
+
+.custom-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 20px;
+}
+
+/* Define button styles on hover */
+.custom-button:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+/* Style for exit button */
+.exit-button-container {
+    text-align: center;
+}
+
+.exit-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 100%;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 20px;
+    display: inline-block; /* Display inline so it appears on the same line as the form */
+}
+
+/* Define button styles on hover for the exit button */
+.exit-button:hover {
+    background-color: var(--link-color);
+    color: #fff;
+}
+
+a.exit-button {
+    text-decoration: none;
+}
